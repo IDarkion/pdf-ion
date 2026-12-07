@@ -4,7 +4,7 @@ A lightweight PDF viewer for [Pulsar](https://pulsar-edit.dev). It opens `.pdf` 
 
 Unlike viewers based on PDF.js, PDFion bundles no PDF engine: the package is a few kilobytes and PDFs render with the same engine as Chrome.
 
-![PDFion showing a PDF in Pulsar](https://raw.githubusercontent.com/IDarkion/pdfion/main/docs/screenshot.png)
+![PDFion showing a PDF in Pulsar](https://raw.githubusercontent.com/IDarkion/pdf-ion/main/docs/screenshot.png)
 
 Part of the Ion family, and it also works in [Ion Code](https://github.com/IDarkion/ion-code).
 
@@ -20,10 +20,10 @@ Part of the Ion family, and it also works in [Ion Code](https://github.com/IDark
 
 ## Install
 
-In Pulsar: **Settings → Install**, search for `pdfion`. Or from a terminal:
+In Pulsar: **Settings → Install**, search for `pdf-ion`. Or from a terminal:
 
 ```
-ppm install pdfion
+ppm install pdf-ion
 ```
 
 ## How it works
@@ -34,13 +34,13 @@ Pulsar's window doesn't enable Chromium's PDF plugin, but it does allow `<webvie
 
 | Command | Where |
 |---|---|
-| `pdfion:find` | PDF tab (`Ctrl+F` / `Cmd+F`) |
-| `pdfion:open-in-viewer` | Tree view (right-click on a `.pdf`) |
-| `pdfion:open-with-default-app` | Tree view (right-click on a `.pdf`) |
+| `pdf-ion:find` | PDF tab (`Ctrl+F` / `Cmd+F`) |
+| `pdf-ion:open-in-viewer` | Tree view (right-click on a `.pdf`) |
+| `pdf-ion:open-with-default-app` | Tree view (right-click on a `.pdf`) |
 
 ## Related
 
-- [HTMLion](https://github.com/IDarkion/htmlion): live viewer for self-contained HTML pages.
+- [HTMLion](https://github.com/IDarkion/html-ion): live viewer for self-contained HTML pages.
 - [Ion Code](https://github.com/IDarkion/ion-code): a portable editor based on Pulsar that bundles these viewers.
 
 ## License

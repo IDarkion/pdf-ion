@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Package renamed from `pdfion` to `pdf-ion` (the Ion family names: pdf-ion, html-ion). If you installed `pdfion`, uninstall it and install `pdf-ion`.
+- Commands are now `pdf-ion:find`, `pdf-ion:open-in-viewer` and `pdf-ion:open-with-default-app`.
+
 ## 0.1.0
 
 - First release: opens `.pdf` files in a tab with Chromium's built-in viewer (zoom, outline, rotate, print).

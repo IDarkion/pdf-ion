@@ -10,7 +10,7 @@
     "preview",
     "ion"
   ],
-  "repository": "https://github.com/IDarkion/pdfion",
+  "repository": "https://github.com/IDarkion/pdf-ion",
   "license": "MIT",
   "engines": {
     "atom": ">=1.100.0 <2.0.0"

@@ -1,5 +1,5 @@
 '.platform-win32 .pdfion, .platform-linux .pdfion':
-  'ctrl-f': 'pdfion:find'
+  'ctrl-f': 'pdf-ion:find'
 
 '.platform-darwin .pdfion':
-  'cmd-f': 'pdfion:find'
+  'cmd-f': 'pdf-ion:find'
