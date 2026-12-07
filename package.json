@@ -1,0 +1,21 @@
+{
+  "name": "pdfion",
+  "main": "./lib/main",
+  "version": "0.1.0",
+  "description": "Lightweight PDF viewer for Pulsar, using the viewer already built into Chromium: search, zoom, outline, rotate and print, with nothing extra to download. Part of the Ion family, also works in Ion Code.",
+  "keywords": [
+    "pdf",
+    "viewer",
+    "reader",
+    "preview",
+    "ion"
+  ],
+  "repository": "https://github.com/IDarkion/pdfion",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.100.0 <2.0.0"
+  },
+  "deserializers": {
+    "PdfionView": "deserializarVista"
+  }
+}
