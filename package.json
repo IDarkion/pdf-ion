@@ -1,5 +1,5 @@
 {
-  "name": "pdfion",
+  "name": "pdf-ion",
   "main": "./lib/main",
   "version": "0.1.0",
   "description": "Lightweight PDF viewer for Pulsar, using the viewer already built into Chromium: find, zoom, outline, rotate and print, with nothing extra to download. Part of the Ion family, also works in Ion Code.",
