@@ -1,0 +1,5 @@
+'.platform-win32 .pdfion, .platform-linux .pdfion':
+  'ctrl-f': 'pdfion:find'
+
+'.platform-darwin .pdfion':
+  'cmd-f': 'pdfion:find'

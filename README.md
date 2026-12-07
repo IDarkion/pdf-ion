@@ -2,6 +2,8 @@
 
 A lightweight PDF viewer for [Pulsar](https://pulsar-edit.dev). It opens `.pdf` files in a tab with the viewer that already ships inside Chromium (the same one Chrome uses), so there is nothing extra to download.
 
+Unlike viewers based on PDF.js, PDFion bundles no PDF engine: the package is a few kilobytes and PDFs render with the same engine as Chrome.
+
 ![PDFion showing a PDF in Pulsar](https://raw.githubusercontent.com/IDarkion/pdfion/main/docs/screenshot.png)
 
 Part of the Ion family, and it also works in [Ion Code](https://github.com/IDarkion/ion-code).
@@ -9,7 +11,8 @@ Part of the Ion family, and it also works in [Ion Code](https://github.com/IDark
 ## Features
 
 - Open any `.pdf` from the tree view, the fuzzy finder or **File → Open**: it opens in a tab, not in another app.
-- Chromium's viewer toolbar: page thumbnails and outline, search (`Ctrl+F`), zoom, fit to page, rotate, download and print.
+- Chromium's viewer toolbar: page thumbnails and outline, zoom, fit to page, rotate, download and print.
+- **Find in PDF** box in PDFion's bar: type a word, `Enter` for the next match, `Shift+Enter` for the previous one, `Esc` to clear. `Ctrl+F` (`Cmd+F` on macOS) jumps to it while the tab is focused.
 - Reloads by itself when the PDF changes on disk (handy when a script or LaTeX rebuilds it).
 - PDFion's own bar: **Open with Default App**, **Show in Folder** and **Reload**.
 - Right-click a `.pdf` in the tree view: **Open in PDF Viewer** or **Open with Default App**.
@@ -31,6 +34,7 @@ Pulsar's window doesn't enable Chromium's PDF plugin, but it does allow `<webvie
 
 | Command | Where |
 |---|---|
+| `pdfion:find` | PDF tab (`Ctrl+F` / `Cmd+F`) |
 | `pdfion:open-in-viewer` | Tree view (right-click on a `.pdf`) |
 | `pdfion:open-with-default-app` | Tree view (right-click on a `.pdf`) |
 
